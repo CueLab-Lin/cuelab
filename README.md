@@ -46,7 +46,7 @@ CueLab analyses your tracks and sets cues **A to H** for you, suggests what to p
 3. If you see "Windows protected your PC": click **More info → Run anyway**.
 4. Quit Serato DJ Pro before writing cues to Serato.
 
-**Needs:** Windows 10 or 11 (64-bit), about 2 GB of space.
+**Needs:** Windows 10 or 11 (64-bit), about 1.6 GB of space.
 
 **Privacy:** CueLab runs on your Mac. Your music and your analysis results never leave it.
 
@@ -74,7 +74,7 @@ Open an [issue](https://github.com/CueLab-Lin/cuelab/issues) or find **DJ LIN** 
 
 **需要：** Apple 晶片 Mac（M1 以上）、macOS 12 以上、約 1.2 GB 空間。
 
-**Windows（測試版）：** [下載 CueLab-windows.zip](https://github.com/CueLab-Lin/cuelab/releases/latest/download/CueLab-windows.zip) → 按右鍵「全部解壓縮」→ 打開 CueLab 資料夾雙擊 CueLab.exe（出現「Windows 已保護您的電腦」就按「其他資訊」→「仍要執行」）。需要 Windows 10／11（64 位元）、約 2 GB 空間。
+**Windows（測試版）：** [下載 CueLab-windows.zip](https://github.com/CueLab-Lin/cuelab/releases/latest/download/CueLab-windows.zip) → 按右鍵「全部解壓縮」→ 打開 CueLab 資料夾雙擊 CueLab.exe（出現「Windows 已保護您的電腦」就按「其他資訊」→「仍要執行」）。需要 Windows 10／11（64 位元）、約 1.6 GB 空間。
 
 ---
 
