@@ -116,6 +116,9 @@ h2 .zh { font-family: "Noto Sans TC", var(--display); font-weight: 900; }
 
 /* install */
 .install { padding-block: 72px; border-top: 1px solid var(--line); }
+.install h3.os { margin-top: 34px; font-size: 22px; }
+.install h3.os small { font-size: 13px; color: var(--muted); font-weight: 500; margin-left: 6px; }
+.install .dl + h3.os { margin-top: 56px; }
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 28px; counter-reset: s; }
 .step { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 22px; }
 .step .n { font: 800 34px/1 var(--display); color: var(--blue); }
@@ -157,9 +160,10 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: 
         </p>
         <div class="cta">
           <a class="btn primary dlbtn" href="#install"><span class="zh">免費下載 Mac 版</span><span class="en">Download for Mac — free</span></a>
+          <a class="btn ghost dlwin" href="#install"><span class="zh">Windows 版（測試版）</span><span class="en">Windows (beta)</span></a>
           <a class="btn ghost" href="#cue"><span class="zh">看看能做什麼</span><span class="en">See what it does</span></a>
         </div>
-        <div class="fine"><span class="zh">Apple 晶片 Mac（M1 以上）· macOS 12 以上 · 你的音樂只留在你的電腦</span><span class="en">Apple silicon Mac (M1 or newer) · macOS 12+ · your music never leaves your Mac</span></div>
+        <div class="fine"><span class="zh">Apple 晶片 Mac（M1 以上）· Windows 10／11（測試版）· 你的音樂只留在你的電腦</span><span class="en">Apple silicon Mac (M1 or newer) · Windows 10/11 (beta) · your music never leaves your computer</span></div>
       </div>
       <div class="phone">
         <video id="promo" autoplay muted loop playsinline preload="metadata" poster="media/poster-zh.jpg" aria-label="CueLab promo video">
@@ -249,8 +253,9 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: 
       <div class="txt">
         <div class="tag">04 · LEARN</div>
         <h3><span class="zh">貼上 1001 網址，學名 DJ 怎麼接</span><span class="en">Paste a 1001tracklists link. Learn how the pros mix.</span></h3>
-        <p><span class="zh">CueLab 讀歌單、在你電腦裡找到這些歌，找出每一次換歌的位置：B 從哪個 Cue 出來、A 在哪裡收。按 ▶ 直接聽原本那一段。</span><span class="en">CueLab reads the tracklist, finds the tracks on your Mac and works out every hand-over: which cue B comes out of and where A leaves. Press ▶ to hear that moment in the original set.</span></p>
+        <p><span class="zh">CueLab 讀歌單、自動從 YouTube、SoundCloud、Mixcloud 抓那套 Set 的錄音，在你電腦裡找到這些歌，找出每一次換歌的位置：B 從哪個 Cue 出來、A 在哪裡收。按 ▶ 直接聽原本那一段。</span><span class="en">CueLab reads the tracklist, gets the set's recording from YouTube, SoundCloud or Mixcloud, finds the tracks on your computer and works out every hand-over: which cue B comes out of and where A leaves. Press ▶ to hear that moment in the original set.</span></p>
         <ul>
+          <li><span class="zh">錄音自動抓，不用自己找檔案</span><span class="en">The recording is fetched for you, no file hunting</span></li>
           <li><span class="zh">缺哪幾首歌一目了然</span><span class="en">See at a glance which tracks you're missing</span></li>
           <li><span class="zh">整套歌單照 DJ 的順序放進 Serato</span><span class="en">Put the whole set into Serato in the DJ's order</span></li>
         </ul>
@@ -271,6 +276,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: 
   <section class="install" id="install">
     <div class="wrap">
       <h2><span class="zh">下載與安裝</span><span class="en">Download and install</span></h2>
+      <h3 class="os"><span class="zh">Mac</span><span class="en">Mac</span></h3>
       <div class="steps">
         <div class="step"><div class="n">1</div><h4><span class="zh">下載、解壓縮</span><span class="en">Download and unzip</span></h4><p><span class="zh">雙擊 CueLab 壓縮檔，把 CueLab.app 拖進「應用程式」。</span><span class="en">Double-click the zip and drag CueLab.app into Applications.</span></p></div>
         <div class="step"><div class="n">2</div><h4><span class="zh">第一次：右鍵 → 打開</span><span class="en">First time: right-click → Open</span></h4><p><span class="zh">還是被擋的話，到「系統設定 → 隱私權與安全性」按「強制打開」。</span><span class="en">Still blocked? System Settings → Privacy &amp; Security → Open Anyway.</span></p></div>
@@ -280,12 +286,28 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: 
         <span><span class="zh">Apple 晶片 Mac（M1 以上）</span><span class="en">Apple silicon Mac (M1 or newer)</span></span>
         <span>macOS 12+</span>
         <span>Serato DJ Pro</span>
-        <span><span class="zh">約 1.2 GB 空間</span><span class="en">About 1.2 GB of space</span></span>
+        <span><span class="zh">約 1.3 GB 空間</span><span class="en">About 1.3 GB of space</span></span>
         <span><span class="zh">免費</span><span class="en">Free</span></span>
       </div>
       <div class="dl">
-        <a class="btn primary dlbtn" id="dl" href="#install"><span class="zh">下載 CueLab 2.3</span><span class="en">Download CueLab 2.3</span> <small class="mono">517 MB</small></a>
+        <a class="btn primary dlbtn" id="dl" href="#install"><span class="zh">下載 CueLab 2.4（Mac）</span><span class="en">Download CueLab 2.4 for Mac</span> <small class="mono">560 MB</small></a>
         <span class="fine" id="dlnote"><span class="zh">下載連結即將開放，追蹤 Threads 看最新消息。</span><span class="en">The download link is coming soon. Follow on Threads for news.</span></span>
+      </div>
+
+      <h3 class="os" id="windows"><span class="zh">Windows <small>測試版</small></span><span class="en">Windows <small>beta</small></span></h3>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><h4><span class="zh">下載、全部解壓縮</span><span class="en">Download and extract all</span></h4><p><span class="zh">在壓縮檔上按右鍵 →「全部解壓縮」，再打開資料夾裡的 CueLab.exe。</span><span class="en">Right-click the zip → Extract All, then open CueLab.exe in the folder.</span></p></div>
+        <div class="step"><div class="n">2</div><h4><span class="zh">藍色警告：其他資訊 → 仍要執行</span><span class="en">Blue warning: More info → Run anyway</span></h4><p><span class="zh">CueLab 是個人做的免費軟體，沒有付費買微軟的簽章，所以第一次會跳出這個提醒。</span><span class="en">CueLab is a free app made by one DJ, not signed with a paid Microsoft certificate, so Windows warns the first time.</span></p></div>
+        <div class="step"><div class="n">3</div><h4><span class="zh">加入歌曲，開始分析</span><span class="en">Add tracks and analyse</span></h4><p><span class="zh">寫入 Serato 前記得先把 Serato DJ Pro 關掉。測試版有問題歡迎到 Threads 告訴我。</span><span class="en">Quit Serato DJ Pro before writing your cues. Found a problem in the beta? Tell me on Threads.</span></p></div>
+      </div>
+      <div class="req">
+        <span>Windows 10 / 11（64-bit）</span>
+        <span>Serato DJ Pro</span>
+        <span><span class="zh">約 1.6 GB 空間</span><span class="en">About 1.6 GB of space</span></span>
+        <span><span class="zh">免費</span><span class="en">Free</span></span>
+      </div>
+      <div class="dl">
+        <a class="btn primary dlwin" href="#install"><span class="zh">下載 CueLab 2.4（Windows 測試版）</span><span class="en">Download CueLab 2.4 for Windows (beta)</span> <small class="mono">685 MB</small></a>
       </div>
     </div>
   </section>
@@ -302,6 +324,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: 
 <script>
 // the download link: paste the shared Google Drive (or other) link here
 const DOWNLOAD_URL = 'https://github.com/CueLab-Lin/cuelab/releases/latest/download/CueLab-mac.zip';
+const DOWNLOAD_WIN = 'https://github.com/CueLab-Lin/cuelab/releases/latest/download/CueLab-windows.zip';
 (function () {
   const root = document.documentElement, vid = document.getElementById('promo');
   let lang = 'en';
@@ -331,6 +354,7 @@ const DOWNLOAD_URL = 'https://github.com/CueLab-Lin/cuelab/releases/latest/downl
     document.querySelectorAll('.dlbtn').forEach((a) => { a.href = DOWNLOAD_URL; a.target = '_blank'; a.rel = 'noopener'; });
     document.getElementById('dlnote').hidden = true;
   }
+  document.querySelectorAll('.dlwin').forEach((a) => { a.href = DOWNLOAD_WIN; a.target = '_blank'; a.rel = 'noopener'; });
 })();
 </script>
 </html>
