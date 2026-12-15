@@ -25,7 +25,7 @@ CueLab analyses your tracks and sets cues **A to H** for you, suggests what to p
 | **MIX** | Suggestions for the next track by key, tempo, energy and vocals. Press preview to hear A's **F** hand over to B's **C**, both decks beat-matched. |
 | **SET** | Build a whole set from your library along an energy curve: warm-up, always up, classic arc or peak time. |
 | **LEARN** | Paste a 1001tracklists, YouTube, SoundCloud or Mixcloud link. CueLab finds the tracks on your Mac and shows every hand-over: which cue B comes out of and where A leaves. |
-| **Serato** | Cues, genres and whole sets go into Serato DJ Pro. Your existing cues are backed up first, and tracks you cued by hand are skipped. |
+| **Serato** | Cues, genres and whole sets go into Serato DJ Pro. Your existing cues are backed up first, and you see and choose which tracks will change before writing. |
 
 ![CueLab MIX screen](screenshots/mix.jpg)
 
